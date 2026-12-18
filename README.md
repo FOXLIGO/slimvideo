@@ -5,16 +5,16 @@
 ![SlimVideo Banner](https://img.shields.io/badge/SlimVideo-Hardware%20Accelerated-38bdf8?style=for-the-badge&logo=android&logoColor=white)
 <br/>
 
-[![GitHub Release](https://img.shields.io/github/v/release/slayergaming47786-cyber/slimvideo?style=flat-square&color=38bdf8&label=Latest%20Release)](https://github.com/slayergaming47786-cyber/slimvideo/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/slayergaming47786-cyber/slimvideo/build-apk.yml?branch=main&style=flat-square&label=Build%20APK)](https://github.com/slayergaming47786-cyber/slimvideo/actions)
-[![Platform](https://img.shields.io/badge/Platform-Native%20Android%20%7C%20Web%20PWA-a855f7?style=flat-square)](https://github.com/slayergaming47786-cyber/slimvideo)
+[![GitHub Release](https://img.shields.io/github/v/release/FOXLIGO/slimvideo?style=flat-square&color=38bdf8&label=Latest%20Release)](https://github.com/FOXLIGO/slimvideo/releases)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/FOXLIGO/slimvideo/build-apk.yml?branch=main&style=flat-square&label=Build%20APK)](https://github.com/FOXLIGO/slimvideo/actions)
+[![Platform](https://img.shields.io/badge/Platform-Native%20Android%20%7C%20Web%20PWA-a855f7?style=flat-square)](https://github.com/FOXLIGO/slimvideo)
 [![License](https://img.shields.io/badge/License-MIT-10b981?style=flat-square)](LICENSE)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20On--Device%20%7C%20Offline-10b981?style=flat-square)](#-privacy--security)
 
 **Smart, high-performance, 100% on-device video compressor for Android & Web.**  
 Reduces heavy **700+ MB** smartphone camera recordings to **~8–15 MB** (or **~4–5 MB** in Ultra Saver mode) with stunning visual clarity, zero battery drain, and complete privacy.
 
-[📥 Download Latest APK (v2.3.0)](https://github.com/slayergaming47786-cyber/slimvideo/releases/latest) • [✨ Key Features](#-key-features) • [⚙️ Compression Presets](#-compression-presets) • [🏗️ Architecture](#%EF%B8%8F-architecture--tech-stack) • [🚀 Getting Started](#-getting-started)
+[📥 Download Latest APK (v2.3.0)](https://github.com/FOXLIGO/slimvideo/releases/latest) • [✨ Key Features](#-key-features) • [⚙️ Compression Presets](#-compression-presets) • [🏗️ Architecture](#%EF%B8%8F-architecture--tech-stack) • [🚀 Getting Started](#-getting-started)
 
 </div>
 
@@ -158,7 +158,7 @@ flowchart TD
 ## 📥 Download & Installation
 
 ### Android APK
-1. Download the latest release APK from [GitHub Releases](https://github.com/slayergaming47786-cyber/slimvideo/releases/latest).
+1. Download the latest release APK from [GitHub Releases](https://github.com/FOXLIGO/slimvideo/releases/latest).
 2. On your Android phone, tap the downloaded `.apk` file.
 3. If prompted, allow **"Install unknown apps"** for your browser/file manager.
 4. Open **SlimVideo** and select any large camera video to compress!
@@ -184,7 +184,7 @@ Open `http://localhost:5173` in Brave, Chrome, or mobile browser. Tap **"Install
 ### Build Android APK Locally
 ```bash
 # Clone the repository
-git clone https://github.com/slayergaming47786-cyber/slimvideo.git
+git clone https://github.com/FOXLIGO/slimvideo.git
 cd slimvideo/android
 
 # Build Debug APK
